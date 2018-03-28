@@ -1,3 +1,6 @@
+![Example](https://github.com/helpscout/library-hsapp/blob/master/Latest/Cover.png?raw=true)
+
+## Core Components
 ![Example](https://github.com/helpscout/library-hsapp/blob/master/Latest/Basic%20Elements.png?raw=true)
 ![Example](https://github.com/helpscout/library-hsapp/blob/master/Latest/Dropdowns.png?raw=true)
 ![Example](https://github.com/helpscout/library-hsapp/blob/master/Latest/Form%20Elements.png?raw=true)
