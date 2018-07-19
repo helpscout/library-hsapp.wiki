@@ -6,7 +6,9 @@
 ![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Docs/Home.png?raw=true)  
 
 ## Embed
-![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Embed/Home.png?raw=true)  
+![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Embed/01%20-%20Home.png?raw=true)  
+![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Embed/02%20-%20iOS.png?raw=true)  
+![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Embed/03%20-%20Android.png?raw=true)  
 
 ## Messaging
 ![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Messaging/01%20-%20All%20Active.png?raw=true)  
