@@ -14,6 +14,7 @@
 ![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/Tables.png?raw=true)
 ![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/Thread%20Types.png?raw=true)
 ![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/Illustrative.png?raw=true)
+![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/Reports.png?raw=true)
 
 ## Chat Components
 Most of the new components for chat live in the [Blue Library](https://github.com/helpscout/library-blue)  
