@@ -1,0 +1,1 @@
+![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Report/Productivity.png?raw=true)
