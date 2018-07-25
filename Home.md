@@ -2,7 +2,8 @@
 
 ## Core Components
 ![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/Icons.png?raw=true)
-![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/Basic%20Elements.png?raw=true)
+![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/Navigation.png?raw=true)
+![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/Convo.png?raw=true)
 ![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/Dropdowns.png?raw=true)
 ![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/Form%20Elements.png?raw=true)
 ![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/Form%20Special%20Elements.png?raw=true)
