@@ -3,7 +3,9 @@
 ![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Customize/02%20-%20Expanded%20Fields.png?raw=true)  
 
 ## Docs
-![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Docs/Home.png?raw=true)  
+![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Docs/01%20-%20Home.png?raw=true)  
+![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Docs/02%20-%20Add%20URL.png?raw=true)  
+![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Docs/03%20-%20Edit.png?raw=true)  
 
 ## Embed
 ![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Beacon%20Settings/Embed/01%20-%20Home.png?raw=true)  
