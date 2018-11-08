@@ -1,2 +1,0 @@
-![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Report/Conversations.png?raw=true)
-![Example](https://raw.githubusercontent.com/helpscout/library-hsapp/master/Latest/_Example/Report/Productivity.png?raw=true)
